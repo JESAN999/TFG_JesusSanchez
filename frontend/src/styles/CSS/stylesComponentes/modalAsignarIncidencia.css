@@ -1,0 +1,258 @@
+/* modalAsignar.css */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(15, 23, 42, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.modal-asignar {
+  background-color: var(--surface);
+  border-radius: 16px;
+  width: 100%;
+  max-width: 480px;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* --- CABECERA --- */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 22px 24px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-header h2 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 2px;
+}
+
+.modal-header span {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.modal-cerrar {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  line-height: 1;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 6px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.modal-cerrar:hover {
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+/* --- INFO DE LA INCIDENCIA --- */
+.modal-incidencia {
+  padding: 16px 24px;
+  background-color: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-incidencia span {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background-color: rgba(245, 158, 11, 0.12);
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: 6px;
+}
+
+.modal-incidencia p {
+  font-size: 13px;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+/* --- LISTA DE TRABAJADORES --- */
+.modal-contenido {
+  padding: 20px 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.modal-contenido h3 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 14px;
+}
+
+.sin-trabajadores {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-secondary);
+}
+
+.sin-trabajadores span {
+  font-size: 30px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.sin-trabajadores p {
+  font-size: 13px;
+  margin: 0;
+}
+
+.trabajadores-disponibles {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.trabajador-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  gap: 12px;
+}
+
+.trabajador-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.trabajador-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  color: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.trabajador-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.trabajador-datos {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.trabajador-datos strong {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.trabajador-datos span {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.trabajador-datos small {
+  font-size: 11px;
+  color: var(--text-secondary);
+  opacity: 0.8;
+}
+
+.trabajador-item button {
+  background-color: var(--primary);
+  color: var(--surface);
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.trabajador-item button:hover {
+  transform: translateY(-1px);
+}
+
+/* --- FOOTER --- */
+.modal-footer {
+  padding: 16px 24px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.modal-footer button {
+  background-color: var(--surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 11px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.modal-footer button:hover {
+  color: var(--text-primary);
+  border-color: var(--text-secondary);
+}
+
+.trabajador-item button {
+  background-color: var(--primary);
+  color: var(--surface);
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.trabajador-item button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(37, 99, 235, 0.35);
+}
+
+.trabajador-item button:active {
+  transform: translateY(0) scale(0.97);
+}

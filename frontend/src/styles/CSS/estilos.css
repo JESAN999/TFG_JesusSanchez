@@ -1,0 +1,78 @@
+.boton {
+    transition: all .2s ease;
+}
+
+.boton:hover {
+    transform: scale(1.05);
+    background: #1f7ae0;
+}
+
+.boton:active {
+    transform: scale(0.96);
+}
+
+.fab {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.fab:hover {
+  transform: scale(1.08);
+}
+
+.fab:active {
+  transform: scale(0.95);
+}
+
+.input-filtro,
+.select-filtro {
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.input-filtro:focus,
+.select-filtro:focus {
+  border-color: var(--primary, #2563EB);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.boton-cargar-mas {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.boton-cargar-mas:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+}
+
+.option-gravedad {
+  transition: transform 0.12s ease, box-shadow 0.15s ease;
+}
+
+.option-gravedad:hover {
+  transform: translateY(-1px);
+}
+
+.option-gravedad:active {
+  transform: scale(0.96);
+}
+
+.boton-formulario {
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.boton-formulario:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.15);
+}
+
+.boton-formulario:active {
+  transform: translateY(0px) scale(0.97);
+}
+
+@keyframes girar-spinner {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.spinner-cargando {
+  animation: girar-spinner 0.8s linear infinite;
+}

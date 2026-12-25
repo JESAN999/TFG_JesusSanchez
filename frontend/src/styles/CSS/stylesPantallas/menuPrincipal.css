@@ -1,0 +1,160 @@
+/* menuPrincipal.css */
+
+.menu-principal {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* antes: height: 100vh; min-height: 100dvh; */
+  width: 100%;
+  background-color: var(--background);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.dashboard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* --- CABECERA DEL DASHBOARD --- */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 32px;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-sizing: border-box;
+}
+
+.dashboard-header h1 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 2px;
+}
+
+.dashboard-header p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.dashboard-header button {
+  background-color: var(--accent);
+  color: #1A1300;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(245, 158, 11, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dashboard-header button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(245, 158, 11, 0.45);
+}
+
+.dashboard-header button:active {
+  transform: translateY(0) scale(0.97);
+}
+
+/* --- CONTENIDO: MAPA + LISTA --- */
+.dashboard-contenido {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.mapa-container {
+  flex: 0 0 65%;
+  height: 100%;
+  position: relative;
+  border-right: 1px solid var(--border);
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 10px;
+  background-color: var(--background);
+}
+
+.incidencias-container {
+  flex: 0 0 35%;
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* --- CONTROLES DE VISTA DEL MAPA --- */
+.mapa-controles {
+  position: absolute;
+  top: 16px;
+  right: 16px; /* antes: left: 16px */
+  left: auto;
+  z-index: 1000;
+  display: flex;
+  background-color: var(--surface);
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  padding: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.mapa-controles button {
+  background: transparent;
+  color: var(--text-secondary);
+  border: none;
+  border-radius: 16px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.mapa-controles button:hover {
+  color: var(--text-primary);
+}
+
+.mapa-controles button.activo {
+  background-color: var(--primary);
+  color: var(--surface);
+}
+
+.mapa-controles-usuarios {
+  position: absolute;
+  top: 76px;
+  right: 16px; /* antes: left: 16px */
+  left: auto;
+  z-index: 1000;
+  display: flex;
+  background-color: var(--surface);
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  padding: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.mapa-controles-usuarios button {
+  background: transparent;
+  color: var(--text-secondary);
+  border: none;
+  border-radius: 16px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.mapa-controles-usuarios button:hover {
+  color: var(--text-primary);
+}
+
+.mapa-controles-usuarios button.activo {
+  background-color: var(--primary);
+  color: var(--surface);
+}

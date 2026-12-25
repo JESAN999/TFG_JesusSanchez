@@ -1,0 +1,240 @@
+/* formularioIncidencia.css */
+
+.formulario-incidencia {
+  padding: 32px 32px 60px;
+  box-sizing: border-box;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.formulario-incidencia-header {
+  margin-bottom: 28px;
+}
+
+.formulario-incidencia-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 4px;
+}
+
+.formulario-incidencia-header p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* --- SECCIONES --- */
+.formulario-seccion {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.formulario-seccion h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* --- CAMPOS --- */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.campo:last-child {
+  margin-bottom: 0;
+}
+
+.campo label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--text-primary);
+  outline: none;
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.campo select {
+  cursor: pointer;
+}
+
+.campo textarea {
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.5;
+}
+
+/* --- FILA DE CAMPOS (país/provincia/ciudad, lat/lng) --- */
+.formulario-fila {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.formulario-fila:last-child {
+  margin-bottom: 0;
+}
+
+.formulario-fila .campo {
+  margin-bottom: 0;
+}
+
+/* Cuando la fila solo tiene 2 campos (Latitud/Longitud), que no se estiren a 3 columnas */
+.formulario-fila:has(.campo:nth-child(2):last-child) {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* --- BOTONES --- */
+.formulario-botones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.formulario-botones button {
+  padding: 13px 24px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.formulario-botones button[type="button"] {
+  background-color: var(--surface);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.formulario-botones button[type="button"]:hover {
+  color: var(--text-primary);
+  border-color: var(--text-secondary);
+}
+
+.formulario-botones button[type="submit"] {
+  background-color: var(--accent);
+  color: #1A1300;
+  border: none;
+  box-shadow: 0 3px 10px rgba(245, 158, 11, 0.35);
+}
+
+.formulario-botones button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(245, 158, 11, 0.45);
+}
+
+.formulario-botones button[type="submit"]:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.buttonSTT {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background-color: var(--surface);
+  color: var(--primary);
+  border: 1.5px solid var(--primary);
+  border-radius: 10px;
+  padding: 13px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.buttonSTT-icono {
+  width: 18px;
+  height: 18px;
+}
+
+.buttonSTT:hover {
+  background-color: var(--primary);
+  color: var(--surface);
+}
+
+.buttonSTT:hover .buttonSTT-icono {
+  filter: brightness(0) invert(1);
+}
+
+.buttonSTT:active {
+  transform: scale(0.98);
+}
+
+.campo-ubicacion {
+  display: flex;
+  gap: 10px;
+}
+
+.campo-ubicacion input {
+  flex: 1;
+}
+
+.buttonReverseGeocoding {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+  background-color: var(--surface);
+  color: var(--primary);
+  border: 1.5px solid var(--primary);
+  border-radius: 10px;
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.buttonReverseGeocoding-icono {
+  width: 16px;
+  height: 16px;
+}
+
+.buttonReverseGeocoding:hover {
+  background-color: var(--primary);
+  color: var(--surface);
+}
+
+.buttonReverseGeocoding:hover .buttonReverseGeocoding-icono {
+  filter: brightness(0) invert(1); /* pasa el icono a blanco al hacer hover, ya que el texto también pasa a blanco */
+}
+
+.buttonReverseGeocoding:active {
+  transform: scale(0.97);
+}
